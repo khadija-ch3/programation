@@ -3,17 +3,24 @@ import java.util.Scanner; //TIP To <b>Run</b> code, press <shortcut actionId="Ru
 public class Main {
     public static void main(String[] args) {
         Scanner scanner= new Scanner(System.in);
-//        int a = scanner.nextInt();
-//        int b = scanner.nextInt();
-//        int c = scanner.nextInt();
-        for (int i =1; i<=3;i++){
-            System.out.println(i + ".titulo");
-            for (int j =1 ;j<=3 ;j++){
-                System.out.println( " " + i + "." + j + " subtitulo");
-                for (int k = 1; k<= 3; k++){
-                    System.out.println(" "+" "+ i+"."+j +"."+ k +" " +  "parràfo");
-                }
+        int n = scanner.nextInt();
+        int[] matrice= new int[n];
+        // rellenar el array
+        for (int i=1 ;i< n;i++) {
+            matrice[i] = scanner.nextInt();
+        }
+        boolean habiaTotal = true;
+        for (int i=1 ;i< n;i++) {
+            boolean noHabia = true;
+            if (matrice[i] == 5){
+                noHabia = false;
+
+            }
+            if (noHabia){
+                System.out.println(habiaTotal = false);
+                break;
             }
         }
+
     }
 }
