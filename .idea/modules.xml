@@ -6,6 +6,7 @@
       <module fileurl="file://$PROJECT_DIR$/matriceInverse/matriceInverse.iml" filepath="$PROJECT_DIR$/matriceInverse/matriceInverse.iml" />
       <module fileurl="file://$PROJECT_DIR$/programation.iml" filepath="$PROJECT_DIR$/programation.iml" />
       <module fileurl="file://$PROJECT_DIR$/prueba/prueba.iml" filepath="$PROJECT_DIR$/prueba/prueba.iml" />
+      <module fileurl="file://$PROJECT_DIR$/sumaColumna/sumaColumna.iml" filepath="$PROJECT_DIR$/sumaColumna/sumaColumna.iml" />
     </modules>
   </component>
 </project>
